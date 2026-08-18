@@ -172,6 +172,12 @@
   }
 }
 @layer utilities {
+  .my-20 {
+    margin-block: calc(var(--spacing) * 20);
+  }
+  .mt-5 {
+    margin-top: calc(var(--spacing) * 5);
+  }
   .mt-6 {
     margin-top: calc(var(--spacing) * 6);
   }
