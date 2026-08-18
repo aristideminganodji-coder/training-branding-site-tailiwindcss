@@ -172,6 +172,9 @@
   }
 }
 @layer utilities {
+  .my-5 {
+    margin-block: calc(var(--spacing) * 5);
+  }
   .my-20 {
     margin-block: calc(var(--spacing) * 20);
   }
@@ -196,6 +199,9 @@
   .mt-40 {
     margin-top: calc(var(--spacing) * 40);
   }
+  .mt-50 {
+    margin-top: calc(var(--spacing) * 50);
+  }
   .mb-5 {
     margin-bottom: calc(var(--spacing) * 5);
   }
@@ -204,6 +210,12 @@
   }
   .mb-10 {
     margin-bottom: calc(var(--spacing) * 10);
+  }
+  .mb-20 {
+    margin-bottom: calc(var(--spacing) * 20);
+  }
+  .mb-40 {
+    margin-bottom: calc(var(--spacing) * 40);
   }
   .ml-3 {
     margin-left: calc(var(--spacing) * 3);
@@ -219,6 +231,18 @@
   }
   .table {
     display: table;
+  }
+  .w-30 {
+    width: calc(var(--spacing) * 30);
+  }
+  .w-50 {
+    width: calc(var(--spacing) * 50);
+  }
+  .w-55 {
+    width: calc(var(--spacing) * 55);
+  }
+  .w-60 {
+    width: calc(var(--spacing) * 60);
   }
   .w-64 {
     width: calc(var(--spacing) * 64);
@@ -282,11 +306,35 @@
   .bg-\[\#F\] {
     background-color: #F;
   }
+  .p-20 {
+    padding: calc(var(--spacing) * 20);
+  }
+  .p-25 {
+    padding: calc(var(--spacing) * 25);
+  }
+  .p-30 {
+    padding: calc(var(--spacing) * 30);
+  }
+  .p-40 {
+    padding: calc(var(--spacing) * 40);
+  }
+  .p-45 {
+    padding: calc(var(--spacing) * 45);
+  }
   .px-6 {
     padding-inline: calc(var(--spacing) * 6);
   }
+  .px-45 {
+    padding-inline: calc(var(--spacing) * 45);
+  }
   .py-2 {
     padding-block: calc(var(--spacing) * 2);
+  }
+  .py-45 {
+    padding-block: calc(var(--spacing) * 45);
+  }
+  .font-sans {
+    font-family: var(--font-sans);
   }
   .text-2xl {
     font-size: var(--text-2xl);
